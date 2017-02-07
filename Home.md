@@ -1,5 +1,4 @@
-Welcome to the My3D wiki!
-
+#Impresoras 3D en el TEC
 Vamos a ver cómo imprimir con las impresoras 3D que hay en el TEC de Mty.
 
 # Para sistema Operativo Windows
