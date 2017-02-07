@@ -47,6 +47,10 @@ Importar PERFIL PLA.ini
 ## Para Imprimir
 
  - exportrar desde cura a gcode
- - meter en sd
-- en la impresora preheat PLA
-- imprimir
+ - meter en sd el fichero
+
+### Desde la impresora
+
+ - hacer preheat PLA
+ - seleccionar fichero
+ - esperar
