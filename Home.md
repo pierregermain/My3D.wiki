@@ -14,6 +14,6 @@ Cama - 60 Grados
 ## importar Perfil PLA.ini
 https://3dfactory.mx/descargas/
 
-Importar PERFIL
+Importar PERFIL PLA.ini
 
 
