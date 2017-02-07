@@ -9,6 +9,7 @@ Vamos a ver cómo imprimir con las impresoras 3D que hay en el TEC de Mty.
 Bajar [cura software](https://ultimaker.com/en/products/cura-software/list) para saber los metros usados.
 
 Vamos a usar la versión `15.04.03` que si soporta impresoras redondas. Más info [aquí](https://ultimaker.com/en/community/21355-am-i-wrong-or-this-new-cura-212-doesnt-support-delta-printers)
+Versión `2.3` no soporta dichas impresoras. Por lo visto `2.4` las volverá a soportar.
 
 ## Configuración Impresora Deltamax del TEC
 
