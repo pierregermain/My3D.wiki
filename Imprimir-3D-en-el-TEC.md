@@ -24,7 +24,7 @@ Z (alto) 360 mm
 [x] Heated Bed
 [x] Machine Center is Zero
 
-GCode Flavor RepRap
+GCode Flavor RepRap Marlin/Sprinter
 
 Noodle Size 0.5 mm
 
