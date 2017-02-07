@@ -6,7 +6,7 @@ Vamos a ver cómo imprimir con las impresoras 3D que hay en el TEC de Mty.
 
 ## Cura Software
 
-Bajar [cura software](https://ultimaker.com/en/products/cura-software) para saber los metros usados.
+Bajar [cura software](https://ultimaker.com/en/products/cura-software/list) para saber los metros usados.
 
 Vamos a usar la versión `15.04.03` que si soporta impresoras redondas. Más info [aquí](https://ultimaker.com/en/community/21355-am-i-wrong-or-this-new-cura-212-doesnt-support-delta-printers)
 
