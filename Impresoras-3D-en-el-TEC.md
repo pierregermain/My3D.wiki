@@ -29,6 +29,8 @@ GCode Flavor RepRap Marlin/Sprinter
 
 Noodle Size 0.5 mm
 
+Build Area Shape : Circular
+
 ```
 
 ## Material
