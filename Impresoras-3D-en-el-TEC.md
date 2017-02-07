@@ -44,4 +44,9 @@ https://3dfactory.mx/descargas/
 
 Importar PERFIL PLA.ini
 
+## Para Imprimir
 
+exportrar desde cura a gcode
+meter en sd
+en la impresora preheat PLA
+imprimir
