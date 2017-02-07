@@ -1,0 +1,44 @@
+Welcome to the My3D wiki!
+
+Vamos a ver cómo imprimir con las impresoras 3D que hay en el TEC de Mty.
+
+# Para sistema Operativo Windows
+
+## Cura Software
+
+Bajar [cura software](https://ultimaker.com/en/products/cura-software) para saber los metros usados.
+
+Vamos a usar la versión `15.04.03` que si soporta impresoras redondas. Más info [aquí](https://ultimaker.com/en/community/21355-am-i-wrong-or-this-new-cura-212-doesnt-support-delta-printers)
+
+## Configuración Impresora Deltamax del TEC
+
+Esta impresora se caracteriza por ser redonda. Tenemos que usar un Sofware que acepte dicho tipo de impresoras.
+
+En la configuración tendremos que usar:
+
+```
+X (ancho) 240 mm
+Y (profundidad) 240 mm
+Z (alto) 360 mm
+
+[x] Heated Bed
+[x] Machine Center is Zero
+
+GCode Flavor RepRap
+
+Noodle Size 0.5 mm
+
+```
+
+## Material
+
+PLA - Tradicional. Fusión a 195 Grados.
+
+Cama - 60 Grados
+
+## Importar Perfil PLA.ini
+https://3dfactory.mx/descargas/
+
+Importar PERFIL PLA.ini
+
+
