@@ -10,6 +10,8 @@ Bajar [cura software](https://ultimaker.com/en/products/cura-software/list) para
 Vamos a usar la versión `15.04.03` que si soporta impresoras redondas. Más info [aquí](https://ultimaker.com/en/community/21355-am-i-wrong-or-this-new-cura-212-doesnt-support-delta-printers)
 Versión `2.3` no soporta dichas impresoras. Por lo visto `2.4` las volverá a soportar.
 
+Dicho programa nos va a permitir exportar a un tipo de fichero que acepte la impresora 3D.
+
 ## Configuración Impresora Deltamax del TEC
 
 Esta impresora se caracteriza por ser redonda. Tenemos que usar un Sofware que acepte dicho tipo de impresoras.
