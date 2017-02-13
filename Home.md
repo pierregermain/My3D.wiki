@@ -36,9 +36,13 @@ Build Area Shape : Circular
 
 ## Material
 
-PLA - Tradicional. Fusión a 195 Grados.
+PLA - Tradicional.
 
-Cama - 60 Grados
+```
+Printing Temp. 195 Grados
+Bed Temp. 60 Grados
+```
+
 
 ## Importar Perfil PLA.ini
 https://3dfactory.mx/descargas/
